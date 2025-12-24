@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment
+.env
+.venv/
+env/
+venv/
+
+# OS
+.DS_Store
+
+# Data / Cache / Outputs
+cache/
+outputs/
+*.csv
+*.html
+*.json
+*.sqlite
+*.db
+
+# Editor
+.vscode/
+.idea/
